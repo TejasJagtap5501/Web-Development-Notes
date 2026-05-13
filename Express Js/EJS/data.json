@@ -1,0 +1,52 @@
+{
+    "Tejas":
+    {
+        "Name":"Tejas",
+        "Followers":600,
+        "Following":250,
+        "Posts":
+        [
+            {
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":100,
+                "comment":20
+            },
+            {
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":150,
+                "comment":30
+            },
+            {
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":200,
+                "comment":10
+            }
+            
+        ]
+    
+    },
+    "Sarthak":
+    {
+        "Name":"Sarthak",
+        "Followers":800,
+        "Following":500,
+        "Posts":
+        [
+            {  
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":150,
+                "comment":20
+            },
+            {
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":110,
+                "comment":30
+            },
+            {
+                "image":"https://in.images.search.yahoo.com/yhs/search;_ylt=AwrPrtBDRZNpVe4wwAvnHgx.;_ylu=Y29sbwMEcG9zAzEEdnRpZAMEc2VjA3Ny?p=photo+man&type=fc_A2EFA035EF5_s69_g_e_d081725_n126114_c999&param1=7&param2=eJwtj8FqwzAQRH9FxwQkZVfWKlZ0SnD6AaWnCh1cR3GEHdvYLi79%2BqJQ5jIwb2CmTTfvwnuFAKSPhedh8C6gMoja85BDKPGoyPPQeBestZ6HNGUIjESrJCqUqJXnoY2jdyENnofv2rvwHH9T39cHksB2Wxpu47awYWUIEhzb0mC0Yz9G71k9TX3c4leX1gMVR1kYtuse67PnrE9dZG1sunHPmsc8PuMBNUnIYkt9r%2Bf0X8nDltefPGCJ88tfSnM%2BXwnEmdAKxDcQJemrqCqy5kIlloCZbzKsQJFAEGA%2FUJ8QTkUhSdHnH4SWU5Q%3D&hsimp=yhs-5918_1&hspart=fc&ei=UTF-8&fr=yhs-fc-5918_1&imgurl=https%3A%2F%2Fwww.bing.com%2Fimages%2Fsearch%3Fview%3DdetailV2%26ccid%3D2E%2FJBXn0%26id%3D16A58D2FCD53B5795445AB38EC5906DA0EA708E9%26thid%3DOIP.2E_JBXn09yUW_rhotHLBzQHaLH%26mediaurl%3Dhttp%3A%2F%2Fimages.unsplash.com%2Fphoto-1592009309602-1dde752490ae%3Fixlib%3Drb-1.2.1%26q%3D80%26fm%3Djpg%26crop%3Dentropy%26cs%3Dtinysrgb%26w%3D1080%26fit%3Dmax%26ixid%3DeyJhcHBfaWQiOjEyMDd9%26exph%3D1620%26expw%3D1080%26q%3Dphoto%2520man%26ck%3DF94E4D67EA5B2CC9F72540EE2A5E7386%26idpp%3Drc%26idpview%3Dsingleimage%26form%3Drc2idp&name=photo+man1&turl=https%3A%2F%2Fsp.yimg.com%2Fib%2Fth%2Fid%2FOIP.2E_JBXn09yUW_rhotHLBzQHaLH%3Fpid%3DApi%26w%3D148%26h%3D148%26c%3D7%26dpr%3D2%26rs%3D1&tt=photo+man1&sigit=xYmS8Zniia6D&sigi=iRYbqUNnF2qr&sign=t9YRUJrZfBJ3&sigt=t9YRUJrZfBJ3",
+                "likes":300,
+                "comment":10
+            }
+        ]
+    }
+}

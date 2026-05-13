@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Api</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Quara</h1>
+    <%for(Post of Posts){%>
+        <div class="div">
+            <h3 class="user"><%=Post.userName%></h3>
+            <h4 class="post"><%=Post.content%></h4>
+            <a href="http://localhost:8080/Posts/<%=Post.id%>">More Info</a>
+            <a href="http://localhost:8080/Posts/<%=Post.id%>/edit">Edit</a>
+            <form method="post" action="/Posts/<%=Post.id%>?_method=DELETE">
+                <button>Delete</button>
+            </form>
+        </div>
+        <hr>
+    <%}%>
+    <br>
+    <a href="http://localhost:8080/Posts/new">Create New Post</a>
+</body>
+</html>

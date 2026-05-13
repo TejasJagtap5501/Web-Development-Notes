@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll Dice</title>
+</head>
+<body>
+    <h1>The Dice number is :<%=random%></h1>
+
+    <!-- /************************************************ -->
+     <!-- use conditional statement inside the html ( Java script lagic in the html) -->
+      <!-- Syntax:<%# javascript code %>  Note: if commant contain ejs then write in <%# comment part %> -->
+
+    <h1>
+        <% if(random==6){%>   <!-- the Javascript part inside the <%# js part%>and html open -->
+            Throw again 
+        <%}%>
+    </h1>
+
+    
+</body>
+</html>

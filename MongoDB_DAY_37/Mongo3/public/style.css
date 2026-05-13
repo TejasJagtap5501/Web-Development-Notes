@@ -1,0 +1,19 @@
+*{
+    background-color:lightblue;
+    margin:0;
+}
+body{
+    margin-left:5px;
+    padding:5px 8px;
+    padding-top:8px;
+}
+.chat{
+    padding:10px;
+    display:inline-block;
+}
+
+#but
+{
+    background-color:beige;
+    color:brown;
+}

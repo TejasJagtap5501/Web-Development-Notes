@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+</head>
+<body>
+    <h1>Edit the information</h1>
+    <hr>
+    <h2>Username:<%=post.userName%></h2>
+    <h2>Id:<%=post.id%></h2>
+    <form method="post" action="/Posts/<%=post.id%>?_method=PATCH">      <!-- // we are conver the post request to patch ( note:after Posts/default structure we can do other request insted of patch ) -->
+        <textarea name="content"  ><%=post.content%></textarea><br>
+        <button>Submit</button>
+    </form>
+
+    
+</body>
+</html>

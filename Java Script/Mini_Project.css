@@ -1,0 +1,55 @@
+/* div{
+    background-color:pink;
+    height:500px;
+    width:400px;
+}
+
+ul{
+    background-color:limegreen;
+}
+
+li{
+    background-color:yellow;
+} */
+
+/* /******
+*********************************************** */
+
+body
+{
+    text-align:center;
+}
+
+.btn{
+    height:200px;
+    width:200px;
+    border:10px solid black;
+    border-radius:15%;
+    margin:2rem;
+}
+
+.Parent{
+    display:flex;
+    justify-content:center;
+}
+
+.red{
+    background-color:red;
+}
+.green{
+    background-color:green;
+}
+.blue{
+    background-color:blue;
+}
+.yellow{
+    background-color: yellow;
+}
+.gameFlash{
+    background-color:white !important;
+}
+
+.userFlash{
+    background-color: Grey !important;
+}
+

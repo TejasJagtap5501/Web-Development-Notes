@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Whatapps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>This is all chats!</h1>
+
+    <%for(let ch of chat){%>
+        <div class="chat">
+            <p>from:<%=ch.from%></p>
+            <div id="msg">
+                <p><i><%=ch.msg%></i></p>
+                <form method="GET" action="/chats/<%=ch._id%>/edit">
+                    <button id="but">Edit</button>
+                </form>
+                
+            </div>
+            <p>to:<%=ch.to%></p>
+            <p><%=ch.created_at%></p>
+            <p><%=ch.created_at.toString().split(" ")[4]%></p>
+            <p><%=ch.created_at.toString().split(" ").slice(0,4).join(" ")%></p>
+               
+        </div>
+        <hr>
+    <%}%>
+    <br>
+    <form method="GET" action="/chats/new">
+        <button>New Data</button>
+    </form>
+</body>
+</html>
